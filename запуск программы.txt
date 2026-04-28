@@ -1,0 +1,5 @@
+
+запуск в терминале:
+cd C:\Users\Аннушка\Desktop\vehicle_detection
+pip install opencv-python numpy pillow ultralytics matplotlib
+python vehicle_detection.py
